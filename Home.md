@@ -1,4 +1,4 @@
-## Spring, myBatis 을 활용한 Web Application 개발 프로젝트
+## Spring, myBatis, Oracle 을 활용한 Web Application 개발 프로젝트
  KT DS 전문가 교육과정 17기  [https://github.com/rnin9/https://github.com/rnin9/KT-DS-17th-university-homepage](https://github.com/rnin9/KT-DS-17th-university-homepage)
 _______________________________________________________________
 
