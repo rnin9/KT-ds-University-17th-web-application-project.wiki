@@ -7,8 +7,17 @@
 
 **팀장** 강민주<br>
 **팀원** 강성현 권은진 김광희 김다인 박문수 여현우 이수찬 조성호<br><br>
+
+## Main
+![](https://user-images.githubusercontent.com/62874963/117596168-b6c00d00-b17d-11eb-8db9-39fbbcf1449e.png)
+<br><br>
+
+
+
 ## E-R diagram
 ![](https://user-images.githubusercontent.com/62874963/117596389-3c43bd00-b17e-11eb-899d-ab3a0fe46e60.png)
+
+
 
 
 
